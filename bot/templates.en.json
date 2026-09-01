@@ -63,5 +63,27 @@
     "color": "0x880000",
     "title": "🎧 {player}'s last words",
     "description": "Their final minute of voice: 50s before death and 10s after."
+  },
+  "altars_created": {
+    "channel": "announcements",
+    "color": "0x9933FF",
+    "title": "⚖ {count} Sacrifice Altars have risen",
+    "description": "Right click the core: give **1 of your lives** to a teammate.\nEach altar only works **TWICE**. Coordinates:\n**{coords}**",
+    "footer": "Day {day}"
+  },
+  "altar_guardian_down": {
+    "channel": "announcements",
+    "color": "0x9933FF",
+    "title": "☠ The Guardian of the altar at [{x}, {z}] has fallen",
+    "description": "{loot}\nThat altar is now unlocked. Remember: it only works ONCE.",
+    "footer": "Day {day}",
+    "ping_role": "espermadeath"
+  },
+  "altar_sacrifice": {
+    "channel": "announcements",
+    "color": "0x9933FF",
+    "title": "⚖ {donor} sacrificed a life for {target}",
+    "description": "**{donor}** has **{donorLives}** lives left · **{target}** now has **{targetLives}**.\nThat altar has **{usesLeft}** use(s) left.",
+    "footer": "Day {day}"
   }
 }

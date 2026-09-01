@@ -63,5 +63,27 @@
     "color": "0x880000",
     "title": "🎧 Ultimas palabras de {player}",
     "description": "Su ultimo minuto de voz: 50s antes de morir y 10s despues."
+  },
+  "altars_created": {
+    "channel": "announcements",
+    "color": "0x9933FF",
+    "title": "⚖ Aparecieron {count} Altares de Sacrificio",
+    "description": "Click derecho al nucleo: dona **1 de tus vidas** a un compa de equipo.\nCada altar solo funciona **DOS veces**. Coordenadas:\n**{coords}**",
+    "footer": "Dia {day}"
+  },
+  "altar_guardian_down": {
+    "channel": "announcements",
+    "color": "0x9933FF",
+    "title": "☠ Cayo el Guardian del altar de [{x}, {z}]",
+    "description": "{loot}\nEse altar queda desbloqueado. Solo funciona UNA vez.",
+    "footer": "Dia {day}",
+    "ping_role": "espermadeath"
+  },
+  "altar_sacrifice": {
+    "channel": "announcements",
+    "color": "0x9933FF",
+    "title": "⚖ {donor} sacrifico una vida por {target}",
+    "description": "A **{donor}** le quedan **{donorLives}** vidas · **{target}** ahora tiene **{targetLives}**.\nA ese altar le quedan **{usesLeft}** uso(s).",
+    "footer": "Dia {day}"
   }
 }
